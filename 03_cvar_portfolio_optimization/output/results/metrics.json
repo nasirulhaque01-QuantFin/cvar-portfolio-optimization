@@ -1,0 +1,244 @@
+{
+  "sample": {
+    "start": "2010-01-04",
+    "end": "2026-09-28",
+    "n": 4209,
+    "assets": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "TLT",
+      "GLD",
+      "EFA",
+      "EEM",
+      "VNQ"
+    ],
+    "rebalance_days": 63,
+    "one_way_cost": 0.001
+  },
+  "portfolios": {
+    "min_cvar": {
+      "annual_return": 0.08431723001436642,
+      "annual_volatility": 0.09439864147077667,
+      "sharpe_zero_rf": 0.8932038501896111,
+      "daily_cvar_95": 0.01358962371334464,
+      "max_drawdown": -0.27399670293808154,
+      "observations": 4209,
+      "mean_turnover": 0.03928961012391983,
+      "mean_effective_assets": 2.658801045977038
+    },
+    "min_variance": {
+      "annual_return": 0.08429608578369963,
+      "annual_volatility": 0.09298979708561267,
+      "sharpe_zero_rf": 0.906508976528801,
+      "daily_cvar_95": 0.013407687024048584,
+      "max_drawdown": -0.26951794158156894,
+      "observations": 4209,
+      "mean_turnover": 0.027736341205968334,
+      "mean_effective_assets": 2.6704681070530945
+    },
+    "equal_weight": {
+      "annual_return": 0.10233347031227535,
+      "annual_volatility": 0.13592182125419366,
+      "sharpe_zero_rf": 0.7528847786765365,
+      "daily_cvar_95": 0.0199127778184051,
+      "max_drawdown": -0.26910160241462855,
+      "observations": 4209,
+      "mean_turnover": 0.014925373134328358,
+      "mean_effective_assets": 8.0
+    }
+  },
+  "annual_return_difference_cvar_minus_equal_weight": {
+    "estimate": -0.021285594859869604,
+    "block_bootstrap_ci95": [
+      -0.06407709556344443,
+      0.026548151895589945
+    ]
+  },
+  "solver": {
+    "paths": [
+      "cvxpy:optimal"
+    ],
+    "all_feasible": true
+  },
+  "robustness": {
+    "cost_sensitivity": [
+      {
+        "one_way_cost": 0.0,
+        "method": "min_cvar",
+        "annual_return": 0.0844875794479436,
+        "annual_volatility": 0.09440359730771533,
+        "sharpe_zero_rf": 0.8949614406382232,
+        "daily_cvar_95": 0.0135892823843021,
+        "max_drawdown": -0.27390337388566544,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.0,
+        "method": "min_variance",
+        "annual_return": 0.08441620577741848,
+        "annual_volatility": 0.09299466212541131,
+        "sharpe_zero_rf": 0.907753239251259,
+        "daily_cvar_95": 0.013407593888951849,
+        "max_drawdown": -0.2694885156113753,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.0,
+        "method": "equal_weight",
+        "annual_return": 0.10239844966836809,
+        "annual_volatility": 0.1359285585384007,
+        "sharpe_zero_rf": 0.753325502524474,
+        "daily_cvar_95": 0.0199127778184051,
+        "max_drawdown": -0.2691016024146291,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.001,
+        "method": "min_cvar",
+        "annual_return": 0.08431723001436642,
+        "annual_volatility": 0.09439864147077667,
+        "sharpe_zero_rf": 0.8932038501896111,
+        "daily_cvar_95": 0.01358962371334464,
+        "max_drawdown": -0.27399670293808154,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.001,
+        "method": "min_variance",
+        "annual_return": 0.08429608578369963,
+        "annual_volatility": 0.09298979708561267,
+        "sharpe_zero_rf": 0.906508976528801,
+        "daily_cvar_95": 0.013407687024048584,
+        "max_drawdown": -0.26951794158156894,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.001,
+        "method": "equal_weight",
+        "annual_return": 0.10233347031227535,
+        "annual_volatility": 0.13592182125419366,
+        "sharpe_zero_rf": 0.7528847786765365,
+        "daily_cvar_95": 0.0199127778184051,
+        "max_drawdown": -0.26910160241462855,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.0025,
+        "method": "min_cvar",
+        "annual_return": 0.08406162521398763,
+        "annual_volatility": 0.0943924994974486,
+        "sharpe_zero_rf": 0.8905540764524388,
+        "daily_cvar_95": 0.013590135706908452,
+        "max_drawdown": -0.27413668068308117,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.0025,
+        "method": "min_variance",
+        "annual_return": 0.08411580787277351,
+        "annual_volatility": 0.0929837311821488,
+        "sharpe_zero_rf": 0.904629302388354,
+        "daily_cvar_95": 0.01340782672669369,
+        "max_drawdown": -0.26956207892364725,
+        "observations": 4209
+      },
+      {
+        "one_way_cost": 0.0025,
+        "method": "equal_weight",
+        "annual_return": 0.10223588836479491,
+        "annual_volatility": 0.13591254067244643,
+        "sharpe_zero_rf": 0.7522182122339003,
+        "daily_cvar_95": 0.0199127778184051,
+        "max_drawdown": -0.2691016024146291,
+        "observations": 4209
+      }
+    ],
+    "alpha_sensitivity_last_252d": [
+      {
+        "alpha": 0.9,
+        "solver": "cvxpy:optimal",
+        "effective_assets": 2.76644467231407,
+        "annual_return": 0.047570041945634634,
+        "annual_volatility": 0.10627234493946493,
+        "sharpe_zero_rf": 0.44762390415617137,
+        "daily_cvar_95": 0.015641047091225976,
+        "max_drawdown": -0.07917861368116708,
+        "observations": 252,
+        "SPY": 0.33177023304236203,
+        "QQQ": 9.001405900917208e-12,
+        "IWM": 4.543304508816998e-12,
+        "TLT": 0.45272725475837955,
+        "GLD": 0.21550251215703223,
+        "EFA": 2.637703154837723e-11,
+        "EEM": 1.643673129820615e-12,
+        "VNQ": 6.609271138624248e-13
+      },
+      {
+        "alpha": 0.95,
+        "solver": "cvxpy:optimal",
+        "effective_assets": 2.7269914829039767,
+        "annual_return": 0.04295349963488859,
+        "annual_volatility": 0.1055365215724983,
+        "sharpe_zero_rf": 0.4070012825406766,
+        "daily_cvar_95": 0.015576514344188167,
+        "max_drawdown": -0.07879464322123497,
+        "observations": 252,
+        "SPY": 0.31386836699962556,
+        "QQQ": 1.869046575888957e-12,
+        "IWM": 3.4084302517406474e-13,
+        "TLT": 0.47113380939051547,
+        "GLD": 0.2149978236062084,
+        "EFA": 1.2849971618679206e-12,
+        "EEM": 1.0120148741790557e-13,
+        "VNQ": 5.452094182135396e-14
+      },
+      {
+        "alpha": 0.975,
+        "solver": "cvxpy:optimal",
+        "effective_assets": 2.710729410392269,
+        "annual_return": 0.038271093333630324,
+        "annual_volatility": 0.10819757733981505,
+        "sharpe_zero_rf": 0.3537148822975276,
+        "daily_cvar_95": 0.016079071019338507,
+        "max_drawdown": -0.08079694383010139,
+        "observations": 252,
+        "SPY": 0.27860994498834113,
+        "QQQ": 2.0958648727026608e-11,
+        "IWM": 1.3736606973208672e-12,
+        "TLT": 0.4853527395884296,
+        "GLD": 0.23603731538634184,
+        "EFA": 1.3931982679304999e-11,
+        "EEM": 3.965108053814727e-13,
+        "VNQ": 2.2656477060501793e-13
+      }
+    ]
+  },
+  "source": {
+    "source": "Yahoo Finance public chart endpoint",
+    "downloaded_utc": "2026-11-06T02:38:12.918608+00:00",
+    "start": "2006-09-29",
+    "end": "2026-09-28",
+    "observations": 5029,
+    "tickers": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "TLT",
+      "GLD",
+      "EFA",
+      "EEM",
+      "VNQ"
+    ],
+    "sha256": {
+      "SPY.yahoo.json": "0f8cd6ecc38e293cc819272b416b61d258b4866a879da8277886a33cfc73fb71",
+      "QQQ.yahoo.json": "a83709959a8f484eaf0122250b8889a80c373edc0bfc3fa9732602e24ddc6c76",
+      "IWM.yahoo.json": "3e22bd0deef34106528fd2ee2c24eb3e63f497b38a507728195dd4047ba60bb9",
+      "TLT.yahoo.json": "f1e488cc23bad6217b8d9dc4f9697791cb2fd17d27194b270835ee6e027fcd0b",
+      "GLD.yahoo.json": "ad71118a6a0062fa9ec5feb2998953694dc05a1cff4a1ff75ee431a3947ff499",
+      "EFA.yahoo.json": "88839c2b897affcf2ae9dac69aa610c00fe5eafb4efe97eb2300c0de34ea503a",
+      "EEM.yahoo.json": "64122aa23c77ad85a104ce18c6a19c81c849c4f403632fd92265938c3b1201c7",
+      "VNQ.yahoo.json": "5651b039a9bb34f464bed5e025f7bdb03aa30daf34eb1cb4a5dd0daad5947be3"
+    }
+  }
+}
